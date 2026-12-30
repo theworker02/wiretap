@@ -19,7 +19,7 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/theworker02/wiretap.svg)](https://pkg.go.dev/github.com/theworker02/wiretap)
 [![Go](https://img.shields.io/badge/Go-1.23%2B-148f8a)](https://go.dev/)
 [![Version](https://img.shields.io/badge/version-0.5.0-0b0f12)](CHANGELOG.md)
-[![License](https://img.shields.io/badge/license-Proprietary%20(source--available)-0b0f12)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-0b0f12)](LICENSE)
 [![Go Report Card](https://goreportcard.com/badge/github.com/theworker02/wiretap)](https://goreportcard.com/report/github.com/theworker02/wiretap)
 
 Built by **[@theworker02](https://github.com/theworker02)** Ã¢â‚¬â€ independent tooling for
@@ -281,14 +281,14 @@ FPR ~0.17, recall 1.0 Ã¢â‚¬â€ see [docs/eval.md](docs/eval.md) and [C
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 
 ---
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
